@@ -10,4 +10,4 @@ Chức năng
 
 Công nghệ
 Kotlin, Room 2.6.1, KSP, MVVM, Coroutines Flow, ViewBinding.
-<img src="screenshots/demo.png" width="300" alt="Demo Lab 07" />
+<img width="813" height="912" alt="Capture" src="https://github.com/user-attachments/assets/69bf706e-f01c-467b-b11e-c9ed8ce08c2f" />

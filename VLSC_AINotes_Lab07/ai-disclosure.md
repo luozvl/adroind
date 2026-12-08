@@ -11,5 +11,3 @@ Phần sinh viên tự viết
 - Toàn bộ `NoteEntity`, `NoteDao`, `AppDatabase`, `NoteRepository`, `NoteViewModel`, `MainActivity`.
 - Giao diện `activity_main.xml` và kiểm thử trên máy ảo.
 
-Cam kết
-Tôi cam kết đã hiểu và giải thích được toàn bộ code trong bài nộp.

@@ -1,0 +1,15 @@
+<resources> 
+    <string name="app_name">Lab7 CameraX</string> 
+    <string name="btn_capture">Chụp ảnh</string> 
+    <string name="btn_switch_camera">Đổi Camera (Trước/Sau)</string> 
+    <string name="cd_preview">Khung xem trước camera</string> 
+    <string name="cd_thumbnail">Ảnh vừa chụp</string> 
+    <string name="msg_permission_denied">Bạn đã từ chối quyền Camera. Hãy vào Cài đặt > Ứng dụng > Lab7 CameraX > Quyền để cấp lại. </string> 
+    <string name="msg_camera_start_failed">Không thể mở camera: %1$s</string> 
+    <string name="msg_camera_not_ready">Camera chưa sẵn sàng, vui lòng thử 
+lại.</string> 
+    <string name="msg_capture_success">Đã chụp ảnh %1$d x %2$d px</string> 
+    <string name="msg_capture_failed">Chụp ảnh thất bại: %1$s</string> 
+    <string name="msg_decode_failed">Không chuyển được ảnh sang Bitmap.</string> 
+    <string name="msg_switch_failed">Thiết bị không có camera này.</string> 
+</resources> 

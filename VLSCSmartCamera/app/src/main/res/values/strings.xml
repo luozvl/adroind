@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VLSC Smart Camera</string>
+    <string name="btn_capture">Chụp và hỏi AI</string>
+    <string name="hint_model">Chọn model AI</string>
+    <string name="hint_model_loading">Đang tải danh sáchmodel…</string>
+    <string name="hint_prompt">Nhập câu hỏi về ảnh (để trống để môtả)</string>
+    <string name="default_prompt">Mô tả vật thể chính trongảnh.</string>
+    <string name="system_instruction">Bạn là trợ lý thị giác. Trả lời bằng tiếng Việt, tối đa 3 câu, không dùng markdown.</string>
+    <string name="content_captured">Ảnh vừa chụp</string>
+    <string name="status_idle">Hướng camera vào vật thể rồi nhấn nútchụp.</string>
+    <string name="status_loading">Đang gửi ảnh tới Gemini…</string>
+    <string name="err_format">Lỗi: %1$s</string>
+    <string name="err_permission">Ứng dụng cần quyền camera để chụpảnh.</string>
+    <string name="err_missing_key">Thiếu GEMINI_API_KEY tronglocal.properties.</string>
+    <string name="err_empty_response">Gemini không trả về nội dung.</string>
+    <string name="err_network">Không kết nối được tới máy chủ. Kiểmtra mạng.</string>
+    <string name="err_http">Máy chủ trả về HTTP %1$d. Kiểm tra khóa API hoặc hạn mức.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab Object Detection</string>
+    <string name="status_starting">Đang khởi động camera...</string>
+    <string name="status_no_objects">Chưa phát hiện vật thể</string>
+    <string name="status_detected_count">Phát hiện %1$d vật thể</string>
+    <string name="status_permission_denied">Bạn chưa cấp quyền camera</string>
+    <string name="status_camera_error">Lỗi khởi tạo camera</string>
+    <string name="label_unknown">Không rõ</string>
+    <string name="label_tracking">#%1$d</string>
+    <string name="label_format">%1$s %2$s %3$d%%</string>
+</resources>

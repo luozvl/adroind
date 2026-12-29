@@ -14,8 +14,8 @@
 3. Chạy qua nút **Run** hoặc build debug APK bằng `.\gradlew.bat assembleDebug`.
 
 ## Minh chứng
-![Ảnh 1 – Màn hình camera / nhận diện](screenshots/anh1.png)
-![Ảnh 2 – Kết quả / trạng thái hoạt động](screenshots/anh2.png)
+![Ảnh 1 – Màn hình camera / nhận diện](screenshots/anh1.jpg)
+![Ảnh 2 – Kết quả / trạng thái hoạt động](screenshots/anh2.jpg)
 
 ## Trade-off & Lưu ý kỹ thuật
 - `STRATEGY_KEEP_ONLY_LATEST` + `imageProxy.close()` trong `addOnCompleteListener`: ưu tiên độ trễ thấp, tránh kẹt bộ đệm/đứng hình khi suy luận chậm hơn FPS.
